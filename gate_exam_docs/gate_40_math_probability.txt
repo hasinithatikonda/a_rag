@@ -1,0 +1,8 @@
+Engineering Mathematics: Probability & Distributions (GATE ALL):
+Conditional Probability: P(A|B) = P(A intersection B) / P(B).
+Bayes Theorem: P(A_i | B) = P(B | A_i) * P(A_i) / (Sigma P(B | A_j) * P(A_j)). Used to compute reverse conditional probabilities.
+Probability Distributions:
+1. Binomial Distribution (discrete): P(X = x) = nCx * p^x * (1-p)^{n-x}. Mean = n*p, Variance = n*p*(1-p).
+2. Poisson Distribution (discrete, rare events): P(X = x) = (lambda^x * e^-lambda) / x!. Mean = lambda, Variance = lambda.
+3. Exponential Distribution (continuous): f(x) = lambda * e^(-lambda*x). Mean = 1/lambda.
+4. Normal Distribution (continuous, symmetric bell curve): Characterized by mean mu and standard deviation sigma. Standard normal variable Z = (X - mu) / sigma.

@@ -1,0 +1,8 @@
+Electromagnetic Fields: Electrostatics & Magnetostatics (GATE EE):
+Coulomb's Law: Force between point charges F = q1*q2 / (4 * pi * epsilon * r^2).
+Electric Field Intensity (E): Force per unit charge. Potential V = Integral -E dl.
+Biot-Savart's Law: Magnetic field intensity dH due to differential current element I dl: dH = (I dl x a_r) / (4 * pi * r^2).
+Ampere's Circuital Law: Line integral of H around closed path equals enclosed current: Integral H dl = I_enclosed.
+Boundary Conditions:
+1. Electrostatic boundary: Tangential component of E is continuous (E_t1 = E_t2); normal component of D is discontinuous by surface charge: D_n1 - D_n2 = rho_s.
+2. Magnetostatic boundary: Tangential component of H is discontinuous by surface current H_t1 - H_t2 = K; normal component of B is continuous (B_n1 = B_n2).

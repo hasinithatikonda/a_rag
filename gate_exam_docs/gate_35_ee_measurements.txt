@@ -1,0 +1,8 @@
+Electrical Measurements: Bridge Circuits & Instruments (GATE EE):
+Measurement Bridges: Balanced circuits used to measure passive values:
+1. Wheatstone Bridge: Measures medium resistance.
+2. Kelvin Double Bridge: Measures low resistance (eliminates lead contact resistance).
+3. Maxwell's Bridge / Hay's Bridge: Measures medium / high Q factor inductance.
+4. Schering Bridge: Measures capacitance and dissipation factor.
+5. Wien Bridge: Measures AC frequency.
+Measuring Instruments: Permanent Magnet Moving Coil (PMMC) (deflection proportional to average DC, uniform scale, highly accurate), Moving Iron (MI) (deflection proportional to RMS current squared, non-uniform scale, measures AC and DC), Dynamometer (measures AC/DC power).

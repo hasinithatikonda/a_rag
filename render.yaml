@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: gate-exam-rag-chatbot
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: LANGCHAIN_API_KEY
+        sync: false
+      - key: LANGCHAIN_TRACING_V2
+        value: "true"
+      - key: LANGCHAIN_PROJECT
+        value: "gate-exam-rag-chatbot"
+      - key: EMBEDDING_MODEL_NAME
+        value: "sentence-transformers/all-MiniLM-L6-v2"
+      - key: RERANK_MODEL_NAME
+        value: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+      - key: GROQ_MODEL_NAME
+        value: "meta-llama/llama-4-scout-17b-16e-instruct

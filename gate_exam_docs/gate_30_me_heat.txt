@@ -1,0 +1,5 @@
+Heat Transfer: Conduction, Convection & Radiation (GATE ME/CH):
+Conduction: Governed by Fourier's Law: q = -k * A * dT/dx, where k is thermal conductivity, and dT/dx is temperature gradient.
+Convection: Heat transfer between solid surface and fluid. Governed by Newton's Law of Cooling: q = h * A * (T_s - T_infinity), where h is convective heat transfer coefficient. Dimensionless parameters: Nusselt number (Nu = hL/k), Reynolds (Re), Prandtl (Pr).
+Radiation: Electromagnetic wave heat transfer. Stefan-Boltzmann Law for blackbodies: E = sigma * A * T^4, where T is absolute temperature and sigma = 5.67 * 10^-8 W/m^2*K^4.
+Heat Exchangers: Devices transferring heat between fluids. Analyzed using LMTD (Log Mean Temperature Difference) or NTU-Effectiveness method.

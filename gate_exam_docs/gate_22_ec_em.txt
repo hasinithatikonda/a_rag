@@ -1,0 +1,9 @@
+Electromagnetics: Maxwell's Equations & Waves (GATE EC):
+Maxwell's Equations in differential form:
+1. Gauss's Law: div(D) = rho (charge density)
+2. Gauss's Law for Magnetism: div(B) = 0
+3. Faraday's Law: curl(E) = -dB/dt
+4. Ampere's Law: curl(H) = J + dD/dt (displacement current density).
+Poynting Vector (S): Represents power density and direction of propagation of electromagnetic waves: S = E x H (Watts/m^2).
+Waveguides: Rectangular metal structures used to guide high-frequency waves. Transverse Electric (TE) and Transverse Magnetic (TM) modes.
+Cutoff Frequency for TE_mn or TM_mn mode: f_c = (c / 2) * sqrt((m/a)^2 + (n/b)^2), where a and b are rectangular dimensions.

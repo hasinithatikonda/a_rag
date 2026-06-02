@@ -1,0 +1,10 @@
+Computer Networks: TCP/IP & IP Addressing (GATE CS):
+OSI Reference Model: Physical, Data Link (framing, error control, MAC), Network (routing, IP), Transport (end-to-end, TCP, UDP), Session, Presentation, Application.
+IP Addressing (IPv4): 32-bit addresses divided into classes:
+Class A: 0.0.0.0 to 127.255.255.255 (Subnet mask 255.0.0.0)
+Class B: 128.0.0.0 to 191.255.255.255 (Subnet mask 255.255.0.0)
+Class C: 192.0.0.0 to 223.255.255.255 (Subnet mask 255.255.255.0)
+Class D: 224.0.0.0 to 239.255.255.255 (Multicast)
+Class E: 240.0.0.0 to 255.255.255.255 (Experimental).
+Subnetting splits a network into smaller networks using a subnet mask.
+TCP vs UDP: TCP is connection-oriented, reliable, and byte-stream based with flow control (sliding window) and congestion control (Slow Start, Congestion Avoidance). UDP is connectionless and unreliable.

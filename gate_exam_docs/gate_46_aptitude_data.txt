@@ -1,0 +1,6 @@
+General Aptitude: Data Interpretation (GATE ALL):
+Data Interpretation involves extracting and analyzing information presented in tabular and graphical formats.
+1. Tables: Raw row-column numbers. Requires fast mental arithmetic for averages, ratios, and percentages.
+2. Bar Charts: Discrete categories comparison. Height represents frequency/value.
+3. Pie Charts: Proportional distribution of parts to a whole. Total angle is 360 degrees. Sector angle = (Value / Total Value) * 360.
+4. Line Graphs: Shows trends of variables over time. Slopes indicate rate of change.

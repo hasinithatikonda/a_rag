@@ -1,0 +1,7 @@
+Analog Circuits: Active Filters & Oscillators (GATE EC):
+Active Filters: Utilize active elements like Op-Amps along with resistors and capacitors (no inductors required, avoiding bulky coils at low frequencies). Types: Low-Pass, High-Pass, Band-Pass, Band-Stop, All-Pass.
+Butterworth Filter: Flat magnitude response in the passband. Chebychev Filter: Contains ripples in the passband but has a steeper cutoff roll-off.
+Oscillators: Positive feedback amplifiers satisfying Barkhausen Criterion for sustained oscillations:
+1. The loop gain magnitude is unity: |A * beta| = 1.
+2. The total phase shift around the loop is 0 or 360 degrees.
+Examples: RC Phase Shift, Wien Bridge (low frequency, 1Hz to 1MHz), Hartley, Colpitts (high frequency, RF range), Crystal (highly stable frequency).

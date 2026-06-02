@@ -1,0 +1,5 @@
+Data Structures: Trees, Graphs, and Hash Tables (GATE CS):
+Binary Search Tree (BST): A binary tree where the left subtree contains nodes with keys less than the parent, and the right contains keys greater. Inorder traversal of a BST yields keys in sorted ascending order.
+AVL Trees: A self-balancing BST where the height difference (balance factor) between left and right subtrees is at most 1. Re-balancing is done using Rotations (LL, RR, LR, RL).
+Binary Heaps: A complete binary tree satisfying the Heap Property. Max-heap: Parent value is greater than or equal to children. Insertion and Deletion take O(log n) time. Heapify takes O(n) time.
+Graphs: Represented via Adjacency Matrix (O(V^2) space) or Adjacency List (O(V + E) space). Traversals: Breadth-First Search (BFS) uses a Queue, Depth-First Search (DFS) uses a Stack. Both run in O(V + E) time.

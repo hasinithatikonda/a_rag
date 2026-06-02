@@ -1,0 +1,7 @@
+General Aptitude: Quantitative Aptitude (GATE ALL):
+Key topics and equations in Quantitative Aptitude:
+1. Percentages & Profit/Loss: Profit % = (SP - CP)/CP * 100. Discount % = (MP - SP)/MP * 100.
+2. Ratio & Proportion: Direct variation x = k*y; inverse variation x = k/y.
+3. Time, Speed and Distance: Speed = Distance / Time. Average Speed for equal distance intervals = 2*v1*v2 / (v1 + v2). Relative speed: sum of speeds if moving in opposite directions, difference if moving in same direction.
+4. Work and Time: If A does work in D1 days and B in D2 days, working together they complete it in D1*D2 / (D1 + D2) days. Work done = Rate * Time.
+5. Permutations & Combinations: nPr = n! / (n-r)! (arrangement). nCr = n! / (r! * (n-r)!) (selection).

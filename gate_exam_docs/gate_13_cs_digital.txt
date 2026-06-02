@@ -1,0 +1,6 @@
+Digital Logic: Combinational & Sequential Circuits (GATE CS/EC/EE):
+Boolean Algebra Simplification: Handled using Boolean laws or Karnaugh Maps (K-Maps). K-Maps group adjacent 1s in powers of 2 (2, 4, 8) to find Minimal Sum of Products (SOP).
+Combinational Circuits: Output depends solely on current inputs. Examples: Half Adder, Full Adder, Multiplexer (MUX), Demultiplexer, Decoders, Encoders.
+A 2^n to 1 MUX has n selection lines.
+Sequential Circuits: Output depends on current inputs and past history (possesses memory). Controlled by a clock. Examples: Latches (asynchronous) and Flip-Flops (synchronous, edge-triggered). Types of Flip-Flops: SR, JK, D, T.
+JK Flip-Flop Toggle Condition: When J=1 and K=1, the state toggles on the next clock pulse. If clock duration is too long, race-around condition occurs, which is solved by Master-Slave configuration or edge-triggering.

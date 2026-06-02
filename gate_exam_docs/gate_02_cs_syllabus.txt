@@ -1,0 +1,11 @@
+GATE Computer Science (CS) Syllabus & Weightage:
+The GATE CS exam consists of three sections: General Aptitude (15 marks), Engineering Mathematics (13 marks), and Core Subject Technical Section (72 marks).
+Total marks: 100, consisting of 65 questions to be answered in 3 hours.
+Key Subject areas and typical weightage in GATE CS:
+1. Data Structures & Algorithms: 12-15 marks
+2. Theory of Computation & Compiler Design: 10-12 marks
+3. Computer Networks: 8-10 marks
+4. Operating Systems: 8-10 marks
+5. Databases (DBMS): 6-8 marks
+6. Digital Logic & Computer Organization (COA): 10-12 marks
+7. Discrete Mathematics & Linear Algebra: 10-12 marks.

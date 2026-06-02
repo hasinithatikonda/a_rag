@@ -1,0 +1,6 @@
+Thermodynamics: Laws & Power Cycles (GATE ME):
+Zeroth Law: Defines Temperature and thermal equilibrium.
+First Law: Conservation of energy. For a closed system undergoing a process: Q - W = Delta U. For a steady-flow open system: SFEE (Steady Flow Energy Equation).
+Second Law: Introduces Entropy. Kelvin-Planck Statement: It is impossible to construct a heat engine operating in a cycle to convert all heat from a single reservoir into work (efficiency < 100%). Clausius Statement: Heat cannot flow spontaneously from cold to hot.
+Carnot Cycle: Highly ideal cycle with highest efficiency: eta = 1 - T_L / T_H.
+Power Cycles: Otto Cycle (constant volume heat addition, spark ignition engines), Diesel Cycle (constant pressure heat addition, compression ignition engines), Rankine Cycle (vapor power cycle using steam).

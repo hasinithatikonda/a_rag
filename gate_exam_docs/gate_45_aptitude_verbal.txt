@@ -1,0 +1,6 @@
+General Aptitude: Verbal Aptitude (GATE ALL):
+Verbal Aptitude measures language proficiency, reading comprehension, and basic grammar.
+1. Tenses and Agreement: Subject-verb agreement (singular subject takes singular verb). Correct usage of tenses (past, present, future perfect).
+2. Prepositions and Conjunctions: Appropriate contextual choice of prepositions (e.g. 'independent of' rather than 'independent from').
+3. Vocabulary: Synonyms, antonyms, and analogies. Analogy maps parallel relationships: 'A is to B as C is to D'.
+4. Reading Comprehension: Drawing logical inferences and identifying the central theme from a given short passage. Answers must rely strictly on information stated in the passage, avoiding external assumptions.

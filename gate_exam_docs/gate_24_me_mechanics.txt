@@ -1,0 +1,6 @@
+Engineering Mechanics: Statics & Dynamics (GATE ME/CE):
+Equilibrium Conditions for 2D Coplanar Force System: Sum of horizontal forces is zero (sigma F_x = 0), sum of vertical forces is zero (sigma F_y = 0), sum of moments about any point is zero (sigma M = 0).
+Friction: Limiting friction force F_s = mu_s * N, where N is the normal reaction. Dynamic friction F_k < F_s.
+Trusses: Structurally stable frames composed of members connected at joints. Solved using Method of Joints (isolated joints) or Method of Sections (cuts sections through members).
+Work-Energy Theorem: Net work done by all forces acting on a body equals the change in its kinetic energy: W_net = Delta KE = 0.5 * m * (v^2 - u^2).
+Impulse-Momentum Principle: Integral of force over time equals the change in linear momentum: Integral F dt = m * v - m * u.

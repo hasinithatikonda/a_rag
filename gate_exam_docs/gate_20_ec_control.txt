@@ -1,0 +1,5 @@
+Control Systems: Stability & Frequency Response (GATE EC/EE):
+Transfer Function: Laplace transform of output divided by Laplace transform of input, assuming zero initial conditions. Poles are the roots of the denominator polynomial (characteristic equation); Zeros are roots of the numerator.
+Routh-Hurwitz Stability Criterion: A system is stable if and only if all coefficients in the first column of the Routh array are positive (no sign changes). The number of sign changes equals the number of poles in the right-half of the s-plane (unstable poles).
+Bode Plot: Logarithmic frequency response plots of magnitude and phase. Gain Margin (GM) and Phase Margin (PM) determine stability margins. Stable system: GM > 0 dB, PM > 0 degrees.
+Nyquist Stability Criterion: Relates the number of unstable closed-loop poles (Z) to open-loop poles (P) and encirclements (N) of the (-1, j0) point: Z = N + P.

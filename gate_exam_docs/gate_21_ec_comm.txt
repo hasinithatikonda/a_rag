@@ -1,0 +1,5 @@
+Communications: Amplitude & Digital Modulation (GATE EC):
+Amplitude Modulation (AM): Magnitude of carrier wave varies linearly with the modulating message signal. Modulation index m = A_m / A_c. Total transmitted power P_t = P_c * (1 + m^2 / 2).
+Frequency Modulation (FM): Frequency of carrier wave varies based on message signal. Bandwidth is computed via Carson's Rule: BW = 2 * (beta + 1) * f_m, where beta is the modulation index.
+Sampling Theorem (Nyquist Rate): A band-limited signal of bandwidth W can be uniquely reconstructed from its samples if the sampling frequency f_s is at least twice the maximum frequency component: f_s >= 2W.
+Digital Modulation: Amplitude Shift Keying (ASK), Frequency Shift Keying (FSK), Phase Shift Keying (PSK), Quadrature Phase Shift Keying (QPSK). Bit Error Rate (BER) is lowest in PSK compared to ASK and FSK.

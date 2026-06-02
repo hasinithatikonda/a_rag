@@ -1,0 +1,6 @@
+Electronic Devices: Semiconductor Physics & Junctions (GATE EC):
+Intrinsic Semiconductors: Pure semiconductors (like pure Silicon). Carrier concentration n_i depends on temperature. n = p = n_i.
+Extrinsic Semiconductors: Doped with impurities. N-type has pentavalent dopants (donor concentration N_D); P-type has trivalent dopants (acceptor concentration N_A).
+Mass Action Law: Under thermal equilibrium, the product of electron and hole concentrations is constant: n * p = n_i^2.
+P-N Junction Depletion Region: Formed by diffusion of majority carriers across the junction, leaving immobile ion cores. Width of depletion region W is proportional to sqrt(1/N_A + 1/N_D). Built-in potential V_bi = V_T * ln(N_A * N_D / n_i^2).
+Forward Bias: Depletion width W decreases, allowing current to flow exponentially. Reverse Bias: W increases, blocking current except for a minor reverse saturation current.

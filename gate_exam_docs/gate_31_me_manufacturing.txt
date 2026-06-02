@@ -1,0 +1,5 @@
+Manufacturing Engineering: Metal Cutting & Machining (GATE ME):
+Orthogonal vs Oblique Metal Cutting: Orthogonal: Cutting edge is perpendicular to feed direction. Oblique: Cutting edge is inclined at an angle.
+Merchant's Analysis: Relates shear angle (phi), friction angle (beta), and rake angle (alpha): 2*phi + beta - alpha = pi/2.
+Taylor's Tool Life Equation: V * T^n = C, where V is cutting speed, T is tool life, n is exponent depending on tool material (HSS ~ 0.1, Carbide ~ 0.25, Ceramic ~ 0.4), and C is constant.
+Casting Processes: Pattern allowance (shrinkage, draft), Gating system design (choke area calculation), Solidification time modeled by Chvorinov's Rule: t_s = B * (V / A)^2, where V is casting volume and A is surface area.

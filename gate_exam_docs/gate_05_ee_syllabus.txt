@@ -1,0 +1,11 @@
+GATE Electrical Engineering (EE) Syllabus:
+Technical Technical subjects in GATE EE are:
+1. Electric Circuits: Network theorems, transient response, steady-state sinusoidal analysis, three-phase circuits, two-port networks, state equations.
+2. Electromagnetic Fields: Coulomb's Law, Electric Field Intensity, Gauss's Law, Biot-Savart's Law, Ampere's Law, Faraday's Law, Maxwell's equations.
+3. Signals & Systems: Representation of continuous and discrete-time signals, LTI systems, Fourier Series and Transform, Laplace Transform, Z-Transform.
+4. Electrical Machines: Single phase transformer, three phase transformers, auto-transformer, DC machines (generators and motors), induction machines, synchronous machines.
+5. Power Systems: Basic power generation concepts, transmission line models, performance of lines, cable performance, bus attenuation, Gauss-Seidel and Newton-Raphson load flow methods, symmetrical and unsymmetrical fault analysis, protection relays and circuit breakers.
+6. Control Systems: Mathematical modeling, feedback principles, transient and steady-state analysis, Bode, Root Loci and Nyquist stability, state variable representation.
+7. Electrical and Electronic Measurements: Bridges, potentiometers, moving coil, moving iron, dynamometer and induction type instruments, digital voltmeters, oscilloscopes.
+8. Analog and Digital Electronics: Operational amplifiers, combinational and sequential logic circuits, multiplexers, Schmitt trigger, A/D and D/A converters.
+9. Power Electronics: Characteristics of semiconductor devices (diode, SCR, MOSFET, IGBT), phase-controlled rectifiers, DC-to-DC converters (choppers), inverters.

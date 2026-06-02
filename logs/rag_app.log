@@ -1,0 +1,527 @@
+2026-06-02 21:19:01 - test_runner - INFO - === Starting Advanced RAG Chatbot Verification Tests ===
+2026-06-02 21:19:01 - test_runner - INFO - Resetting test database...
+2026-06-02 21:19:01 - src.vector_store - INFO - Clearing ChromaDB database...
+2026-06-02 21:19:01 - src.vector_store - INFO - Initializing HuggingFace Embeddings model: sentence-transformers/all-MiniLM-L6-v2...
+2026-06-02 21:19:07 - src.vector_store - INFO - Embeddings model loaded successfully.
+2026-06-02 21:19:07 - src.vector_store - INFO - Initializing persistent ChromaDB at ./chroma_db...
+2026-06-02 21:19:10 - src.vector_store - INFO - ChromaDB initialized successfully.
+2026-06-02 21:19:10 - test_runner - INFO - ✅ Database cleared successfully.
+2026-06-02 21:19:10 - test_runner - INFO - Testing file processing...
+2026-06-02 21:19:10 - src.document_processor - INFO - Loaded 1 pages/sections from antigravity_brief.txt
+2026-06-02 21:19:10 - src.document_processor - INFO - Split antigravity_brief.txt into 4 chunks (size=150, overlap=20).
+2026-06-02 21:19:10 - test_runner - INFO - ✅ Document split into 4 chunks with correct metadata.
+2026-06-02 21:19:10 - test_runner - INFO - Testing Vector Database indexing...
+2026-06-02 21:19:10 - src.vector_store - INFO - Indexing 4 document chunks into ChromaDB...
+2026-06-02 21:19:10 - src.vector_store - INFO - Indexing completed successfully.
+2026-06-02 21:19:10 - test_runner - INFO - ✅ Vector DB indexing verified. Files and chunks accounted for.
+2026-06-02 21:19:10 - test_runner - INFO - Testing Retrieval & Reranking...
+2026-06-02 21:19:10 - src.vector_store - INFO - Performing similarity search for query: 'What is the goal of Project Antigravity?' (top_k=5)
+2026-06-02 21:19:10 - src.reranker - INFO - Loading CrossEncoder model: cross-encoder/ms-marco-MiniLM-L-6-v2...
+2026-06-02 21:19:34 - src.reranker - INFO - CrossEncoder model loaded successfully.
+2026-06-02 21:19:34 - src.reranker - INFO - Reranking 4 candidate chunks for query: 'What is the goal of Project Antigravity?'
+2026-06-02 21:19:34 - src.reranker - INFO - Reranking finished. Top score: 0.9979
+2026-06-02 21:19:34 - test_runner - INFO - ✅ Retrieval and reranking succeeded. Top rerank score: 0.9979
+2026-06-02 21:19:34 - test_runner - INFO - Testing RAG Generation...
+2026-06-02 21:19:34 - test_runner - WARNING - ⚠️ GROQ_API_KEY not configured. Skipping LLM generation testing.
+2026-06-02 21:19:34 - src.document_processor - INFO - Temporary uploads directory cleaned successfully.
+2026-06-02 21:19:34 - test_runner - INFO - === All Verification Tests Passed Successfully! ===
+2026-06-02 21:24:21 - gate_generator - INFO - === Starting Generation of 50 GATE Exam Documents ===
+2026-06-02 21:24:21 - gate_generator - INFO - Created directory: C:\Users\hasin\OneDrive\Documents\a_rag\gate_exam_docs
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_01_overview.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_02_cs_syllabus.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_03_ec_syllabus.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_04_me_syllabus.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_05_ee_syllabus.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_06_cs_toc.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_07_cs_compiler.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_08_cs_algorithms.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_09_cs_datastructures.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_10_cs_dbms.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_11_cs_os.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_12_cs_networks.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_13_cs_digital.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_14_cs_coa.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_15_cs_software.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_16_ec_networks.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_17_ec_signals.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_18_ec_devices.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_19_ec_analog.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_20_ec_control.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_21_ec_comm.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_22_ec_em.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_23_ec_analog_filters.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_24_me_mechanics.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_25_me_materials.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_26_me_machines.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_27_me_vibrations.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_28_me_fluid.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_29_me_thermo.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_30_me_heat.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_31_me_manufacturing.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_32_ee_machines.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_33_ee_power.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_34_ee_powerelectronics.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_35_ee_measurements.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_36_ee_fields.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_37_math_linear.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_38_math_calculus.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_39_math_differential.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_40_math_probability.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_41_math_numerical.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_42_aptitude_quantitative.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_43_aptitude_logical.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_44_aptitude_spatial.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_45_aptitude_verbal.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_46_aptitude_data.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_47_prep_6months.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_48_prep_mocktest.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_49_prep_mistakes.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Generated: gate_50_prep_virtual_calculator.txt
+2026-06-02 21:24:21 - gate_generator - INFO - Successfully generated 50 files in C:\Users\hasin\OneDrive\Documents\a_rag\gate_exam_docs
+2026-06-02 21:24:21 - gate_generator - INFO - Indexing generated documents into persistent ChromaDB...
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_01_overview.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_01_overview.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_02_cs_syllabus.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_02_cs_syllabus.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_03_ec_syllabus.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_03_ec_syllabus.txt into 2 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_04_me_syllabus.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_04_me_syllabus.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_05_ee_syllabus.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_05_ee_syllabus.txt into 2 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_06_cs_toc.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_06_cs_toc.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_07_cs_compiler.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_07_cs_compiler.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_08_cs_algorithms.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_08_cs_algorithms.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_09_cs_datastructures.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_09_cs_datastructures.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_10_cs_dbms.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_10_cs_dbms.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_11_cs_os.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_11_cs_os.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_12_cs_networks.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_12_cs_networks.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_13_cs_digital.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_13_cs_digital.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_14_cs_coa.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_14_cs_coa.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_15_cs_software.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_15_cs_software.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_16_ec_networks.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_16_ec_networks.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_17_ec_signals.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_17_ec_signals.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_18_ec_devices.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_18_ec_devices.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_19_ec_analog.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_19_ec_analog.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_20_ec_control.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_20_ec_control.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_21_ec_comm.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_21_ec_comm.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_22_ec_em.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_22_ec_em.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_23_ec_analog_filters.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_23_ec_analog_filters.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_24_me_mechanics.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_24_me_mechanics.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_25_me_materials.txt
+2026-06-02 21:24:21 - src.document_processor - INFO - Split gate_25_me_materials.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:21 - src.document_processor - INFO - Loaded 1 pages/sections from gate_26_me_machines.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_26_me_machines.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_27_me_vibrations.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_27_me_vibrations.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_28_me_fluid.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_28_me_fluid.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_29_me_thermo.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_29_me_thermo.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_30_me_heat.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_30_me_heat.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_31_me_manufacturing.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_31_me_manufacturing.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_32_ee_machines.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_32_ee_machines.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_33_ee_power.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_33_ee_power.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_34_ee_powerelectronics.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_34_ee_powerelectronics.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_35_ee_measurements.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_35_ee_measurements.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_36_ee_fields.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_36_ee_fields.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_37_math_linear.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_37_math_linear.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_38_math_calculus.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_38_math_calculus.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_39_math_differential.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_39_math_differential.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_40_math_probability.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_40_math_probability.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_41_math_numerical.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_41_math_numerical.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_42_aptitude_quantitative.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_42_aptitude_quantitative.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_43_aptitude_logical.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_43_aptitude_logical.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_44_aptitude_spatial.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_44_aptitude_spatial.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_45_aptitude_verbal.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_45_aptitude_verbal.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_46_aptitude_data.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_46_aptitude_data.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_47_prep_6months.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_47_prep_6months.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_48_prep_mocktest.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_48_prep_mocktest.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_49_prep_mistakes.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_49_prep_mistakes.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - src.document_processor - INFO - Loaded 1 pages/sections from gate_50_prep_virtual_calculator.txt
+2026-06-02 21:24:22 - src.document_processor - INFO - Split gate_50_prep_virtual_calculator.txt into 1 chunks (size=1000, overlap=200).
+2026-06-02 21:24:22 - gate_generator - INFO - Committing 52 chunks to ChromaDB...
+2026-06-02 21:24:22 - src.vector_store - INFO - Initializing HuggingFace Embeddings model: sentence-transformers/all-MiniLM-L6-v2...
+2026-06-02 21:24:28 - src.vector_store - INFO - Embeddings model loaded successfully.
+2026-06-02 21:24:28 - src.vector_store - INFO - Initializing persistent ChromaDB at ./chroma_db...
+2026-06-02 21:24:29 - src.vector_store - INFO - ChromaDB initialized successfully.
+2026-06-02 21:24:29 - src.vector_store - INFO - Indexing 52 document chunks into ChromaDB...
+2026-06-02 21:24:33 - src.vector_store - INFO - Indexing completed successfully.
+2026-06-02 21:24:33 - gate_generator - INFO - Index updated! Current DB count: 56 chunks.
+2026-06-02 21:24:33 - gate_generator - INFO - Files currently indexed in database:
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_50_prep_virtual_calculator.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_49_prep_mistakes.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_48_prep_mocktest.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_47_prep_6months.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_46_aptitude_data.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_45_aptitude_verbal.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_44_aptitude_spatial.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_43_aptitude_logical.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_42_aptitude_quantitative.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_41_math_numerical.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_40_math_probability.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_39_math_differential.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_38_math_calculus.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_37_math_linear.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_36_ee_fields.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_35_ee_measurements.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_34_ee_powerelectronics.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_33_ee_power.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_32_ee_machines.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_31_me_manufacturing.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_30_me_heat.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_29_me_thermo.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_28_me_fluid.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_27_me_vibrations.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_26_me_machines.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_25_me_materials.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_24_me_mechanics.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_23_ec_analog_filters.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_22_ec_em.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_21_ec_comm.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_20_ec_control.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_19_ec_analog.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_18_ec_devices.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_17_ec_signals.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_16_ec_networks.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_15_cs_software.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_14_cs_coa.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_13_cs_digital.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_12_cs_networks.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_11_cs_os.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_10_cs_dbms.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_09_cs_datastructures.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_08_cs_algorithms.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_07_cs_compiler.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_06_cs_toc.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_05_ee_syllabus.txt (2 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_04_me_syllabus.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_03_ec_syllabus.txt (2 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_02_cs_syllabus.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - gate_01_overview.txt (1 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - - antigravity_brief.txt (4 chunks)
+2026-06-02 21:24:33 - gate_generator - INFO - ✅ 50 GATE Exam documents have been successfully generated and fully indexed!
+2026-06-02 21:24:33 - src.document_processor - INFO - Temporary uploads directory cleaned successfully.
+2026-06-02 21:32:52 - src.vector_store - INFO - Initializing HuggingFace Embeddings model: sentence-transformers/all-MiniLM-L6-v2...
+2026-06-02 21:32:58 - src.vector_store - INFO - Embeddings model loaded successfully.
+2026-06-02 21:32:58 - src.vector_store - INFO - Initializing persistent ChromaDB at ./chroma_db...
+2026-06-02 21:32:59 - src.vector_store - INFO - ChromaDB initialized successfully.
+2026-06-02 21:32:59 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:33:48 - src.vector_store - INFO - Performing similarity search for query: 'hi' (top_k=15)
+2026-06-02 21:33:49 - src.reranker - INFO - Loading CrossEncoder model: cross-encoder/ms-marco-MiniLM-L-6-v2...
+2026-06-02 21:33:58 - src.reranker - INFO - CrossEncoder model loaded successfully.
+2026-06-02 21:33:58 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'hi'
+2026-06-02 21:33:59 - src.reranker - INFO - Reranking finished. Top score: 0.0003
+2026-06-02 21:34:00 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:34:00 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:34:00 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8913-acf5-7af0-bfaa-c12a60fd433f
+2026-06-02 21:34:00 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:34:29 - src.rag_chain - INFO - Reformulated query from 'how to apply for gate' to 'The standalone question is: how to apply for gate.'
+2026-06-02 21:34:29 - src.vector_store - INFO - Performing similarity search for query: 'The standalone question is: how to apply for gate.' (top_k=15)
+2026-06-02 21:34:29 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'The standalone question is: how to apply for gate.'
+2026-06-02 21:34:30 - src.reranker - INFO - Reranking finished. Top score: 0.6735
+2026-06-02 21:34:31 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:34:33 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:34:33 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8914-49b7-7640-8c41-691ece017957
+2026-06-02 21:34:33 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:35:02 - src.evaluator - INFO - Generating 5 synthetic QA pairs from indexed documents...
+2026-06-02 21:35:04 - src.evaluator - INFO - Generated QA pair for source 'gate_35_ee_measurements.txt'
+2026-06-02 21:35:04 - src.evaluator - INFO - Generated QA pair for source 'gate_30_me_heat.txt'
+2026-06-02 21:35:05 - src.evaluator - INFO - Generated QA pair for source 'gate_38_math_calculus.txt'
+2026-06-02 21:35:05 - src.evaluator - INFO - Generated QA pair for source 'antigravity_brief.txt'
+2026-06-02 21:35:05 - src.evaluator - INFO - Generated QA pair for source 'gate_27_me_vibrations.txt'
+2026-06-02 21:35:07 - src.evaluator - ERROR - Error syncing dataset with LangSmith: Failed to GET /datasets in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/datasets?limit=100&name=advanced-rag-qa-dataset&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 21:35:07 - src.evaluator - INFO - Starting LangSmith evaluation execution...
+2026-06-02 21:35:07 - src.evaluator - ERROR - Error during evaluation runner: Received unsupported arguments {'project_name': 'advanced-rag-chatbot'}. These arguments are not supported when creating a new experiment.
+2026-06-02 21:35:07 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:39:37 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:39:57 - src.vector_store - INFO - Performing similarity search for query: 'how to prepare' (top_k=15)
+2026-06-02 21:39:57 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'how to prepare'
+2026-06-02 21:39:58 - src.reranker - INFO - Reranking finished. Top score: 0.8214
+2026-06-02 21:39:59 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:40:00 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:40:00 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8919-4ed8-7a72-b8e5-2065cb4964d5
+2026-06-02 21:40:00 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:40:19 - src.rag_chain - INFO - Reformulated query from 'is aptitude common for every paper' to 'The standalone question is: 
+
+Is the General Aptitude section common for all GATE papers?'
+2026-06-02 21:40:19 - src.vector_store - INFO - Performing similarity search for query: 'The standalone question is: 
+
+Is the General Aptitude section common for all GATE papers?' (top_k=15)
+2026-06-02 21:40:19 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'The standalone question is: 
+
+Is the General Aptitude section common for all GATE papers?'
+2026-06-02 21:40:20 - src.reranker - INFO - Reranking finished. Top score: 0.7540
+2026-06-02 21:40:21 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:40:22 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:40:22 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8919-a15e-7e93-aa23-25c2fe0f4475
+2026-06-02 21:40:22 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:45:29 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:46:09 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:46:42 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:47:08 - src.vector_store - INFO - Performing similarity search for query: 'how to prepare' (top_k=15)
+2026-06-02 21:47:08 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'how to prepare'
+2026-06-02 21:47:08 - src.reranker - INFO - Reranking finished. Top score: 0.8214
+2026-06-02 21:47:10 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:47:11 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:47:11 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e891f-e016-75d3-b1df-9d37f1ced86f
+2026-06-02 21:47:11 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:47:46 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:49:09 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:49:21 - src.vector_store - INFO - Performing similarity search for query: 'full form of gate' (top_k=15)
+2026-06-02 21:49:21 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'full form of gate'
+2026-06-02 21:49:22 - src.reranker - INFO - Reranking finished. Top score: 0.5134
+2026-06-02 21:49:23 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:49:24 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:49:24 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8921-ea47-7740-b65a-99253dac1131
+2026-06-02 21:49:24 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:50:22 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:50:30 - src.vector_store - INFO - Performing similarity search for query: 'full form of gate' (top_k=15)
+2026-06-02 21:50:30 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'full form of gate'
+2026-06-02 21:50:31 - src.reranker - INFO - Reranking finished. Top score: 0.5134
+2026-06-02 21:50:32 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:50:33 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:50:33 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8922-f6d9-7711-920f-33882b4d8dd7
+2026-06-02 21:50:34 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:50:48 - src.rag_chain - INFO - Reformulated query from 'exam date' to 'Exam date for what?'
+2026-06-02 21:50:48 - src.vector_store - INFO - Performing similarity search for query: 'Exam date for what?' (top_k=15)
+2026-06-02 21:50:48 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'Exam date for what?'
+2026-06-02 21:50:48 - src.reranker - INFO - Reranking finished. Top score: 0.0219
+2026-06-02 21:50:49 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:50:50 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:50:50 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8923-3499-7cb0-9a76-18abdf2e6f03
+2026-06-02 21:50:50 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:51:14 - src.rag_chain - INFO - Reformulated query from 'what is exam syllabus' to 'The standalone question is: What is the exam syllabus for GATE?'
+2026-06-02 21:51:14 - src.vector_store - INFO - Performing similarity search for query: 'The standalone question is: What is the exam syllabus for GATE?' (top_k=15)
+2026-06-02 21:51:14 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'The standalone question is: What is the exam syllabus for GATE?'
+2026-06-02 21:51:15 - src.reranker - INFO - Reranking finished. Top score: 0.9543
+2026-06-02 21:51:16 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:51:16 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:51:16 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8923-9c6e-7d62-bf88-75283d221017
+2026-06-02 21:51:17 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:51:33 - src.rag_chain - INFO - Reformulated query from 'how to prepare for aptitude' to 'General Aptitude preparation for GATE.'
+2026-06-02 21:51:33 - src.vector_store - INFO - Performing similarity search for query: 'General Aptitude preparation for GATE.' (top_k=15)
+2026-06-02 21:51:33 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'General Aptitude preparation for GATE.'
+2026-06-02 21:51:34 - src.reranker - INFO - Reranking finished. Top score: 0.9896
+2026-06-02 21:51:35 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 21:51:36 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 21:51:36 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8923-e82e-77f2-a371-5ca141206b85
+2026-06-02 21:51:36 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:52:05 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:52:06 - src.evaluator - INFO - Generating 6 synthetic QA pairs from indexed documents...
+2026-06-02 21:52:08 - src.evaluator - INFO - Generated QA pair for source 'gate_09_cs_datastructures.txt'
+2026-06-02 21:52:08 - src.evaluator - INFO - Generated QA pair for source 'gate_07_cs_compiler.txt'
+2026-06-02 21:52:09 - src.evaluator - INFO - Generated QA pair for source 'gate_14_cs_coa.txt'
+2026-06-02 21:52:09 - src.evaluator - INFO - Generated QA pair for source 'gate_34_ee_powerelectronics.txt'
+2026-06-02 21:52:10 - src.evaluator - INFO - Generated QA pair for source 'gate_18_ec_devices.txt'
+2026-06-02 21:52:10 - src.evaluator - INFO - Generated QA pair for source 'gate_15_cs_software.txt'
+2026-06-02 21:52:11 - src.evaluator - ERROR - Error syncing dataset with LangSmith: Failed to GET /datasets in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/datasets?limit=100&name=advanced-rag-qa-dataset&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 21:52:11 - src.evaluator - INFO - Starting LangSmith evaluation execution...
+2026-06-02 21:52:11 - src.evaluator - ERROR - Error during evaluation runner: Received unsupported arguments {'project_name': 'advanced-rag-chatbot'}. These arguments are not supported when creating a new experiment.
+2026-06-02 21:52:11 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:53:56 - src.vector_store - INFO - Initializing HuggingFace Embeddings model: sentence-transformers/all-MiniLM-L6-v2...
+2026-06-02 21:54:02 - src.vector_store - INFO - Embeddings model loaded successfully.
+2026-06-02 21:54:02 - src.vector_store - INFO - Initializing persistent ChromaDB at ./chroma_db...
+2026-06-02 21:54:04 - src.vector_store - INFO - ChromaDB initialized successfully.
+2026-06-02 21:54:04 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 21:54:19 - src.evaluator - INFO - Generating 5 synthetic QA pairs from indexed documents...
+2026-06-02 21:54:21 - src.evaluator - INFO - Generated QA pair for source 'gate_09_cs_datastructures.txt'
+2026-06-02 21:54:21 - src.evaluator - INFO - Generated QA pair for source 'gate_13_cs_digital.txt'
+2026-06-02 21:54:21 - src.evaluator - INFO - Generated QA pair for source 'gate_37_math_linear.txt'
+2026-06-02 21:54:22 - src.evaluator - INFO - Generated QA pair for source 'gate_14_cs_coa.txt'
+2026-06-02 21:54:22 - src.evaluator - INFO - Generated QA pair for source 'gate_12_cs_networks.txt'
+2026-06-02 21:54:23 - src.evaluator - ERROR - Error syncing dataset with LangSmith: Failed to GET /datasets in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/datasets?limit=100&name=advanced-rag-qa-dataset&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 21:54:23 - src.evaluator - INFO - Starting LangSmith evaluation execution...
+2026-06-02 21:54:23 - src.evaluator - ERROR - Error during evaluation runner: Failed to GET /datasets in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/datasets?limit=1&name=advanced-rag-qa-dataset', '{"detail":"Forbidden"}')
+2026-06-02 21:54:23 - src.evaluator - ERROR - Error fetching dashboard data: Client.list_projects() got an unexpected keyword argument 'reference_project_name'. Did you mean 'reference_dataset_name'?
+2026-06-02 22:06:42 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 22:06:55 - src.evaluator - INFO - Generating 2 synthetic QA pairs from indexed documents...
+2026-06-02 22:06:55 - src.vector_store - INFO - Initializing HuggingFace Embeddings model: sentence-transformers/all-MiniLM-L6-v2...
+2026-06-02 22:07:01 - src.vector_store - INFO - Embeddings model loaded successfully.
+2026-06-02 22:07:01 - src.vector_store - INFO - Initializing persistent ChromaDB at ./chroma_db...
+2026-06-02 22:07:02 - src.vector_store - INFO - ChromaDB initialized successfully.
+2026-06-02 22:07:03 - src.evaluator - INFO - Generated QA pair for source 'gate_14_cs_coa.txt'
+2026-06-02 22:07:03 - src.evaluator - INFO - Generated QA pair for source 'gate_40_math_probability.txt'
+2026-06-02 22:07:03 - src.evaluator - INFO - Attempting LangSmith evaluation run...
+2026-06-02 22:07:04 - src.evaluator - WARNING - LangSmith evaluation pipeline failed: Failed to GET /datasets in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/datasets?limit=100&name=advanced-rag-qa-dataset&offset=0', '{"detail":"Forbidden"}'). Falling back to local execution.
+2026-06-02 22:07:04 - src.evaluator - INFO - Running local evaluation suite on 2 test cases...
+2026-06-02 22:07:04 - src.evaluator - INFO - Evaluating local query 1/2: 'What are the three types of cache memory mapping schemes?'
+2026-06-02 22:07:04 - src.vector_store - INFO - Performing similarity search for query: 'What are the three types of cache memory mapping schemes?' (top_k=15)
+2026-06-02 22:07:04 - src.reranker - INFO - Loading CrossEncoder model: cross-encoder/ms-marco-MiniLM-L-6-v2...
+2026-06-02 22:07:13 - src.reranker - INFO - CrossEncoder model loaded successfully.
+2026-06-02 22:07:13 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What are the three types of cache memory mapping schemes?'
+2026-06-02 22:07:13 - src.reranker - INFO - Reranking finished. Top score: 0.9987
+2026-06-02 22:07:14 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 22:07:14 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 22:08:08 - src.evaluator - INFO - Evaluating local query 2/2: 'What is the formula for the Binomial Distribution?'
+2026-06-02 22:08:08 - src.vector_store - INFO - Performing similarity search for query: 'What is the formula for the Binomial Distribution?' (top_k=15)
+2026-06-02 22:08:08 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What is the formula for the Binomial Distribution?'
+2026-06-02 22:08:09 - src.reranker - INFO - Reranking finished. Top score: 0.9585
+2026-06-02 22:08:10 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 22:08:21 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 22:13:37 - src.evaluator - INFO - Saved eval run to local history file: logs\local_eval_history.json
+2026-06-02 22:52:47 - src.vector_store - INFO - Initializing HuggingFace Embeddings model: sentence-transformers/all-MiniLM-L6-v2...
+2026-06-02 22:52:54 - src.vector_store - INFO - Embeddings model loaded successfully.
+2026-06-02 22:52:54 - src.vector_store - INFO - Initializing persistent ChromaDB at ./chroma_db...
+2026-06-02 22:52:57 - src.vector_store - INFO - ChromaDB initialized successfully.
+2026-06-02 22:52:58 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 22:54:00 - src.evaluator - INFO - Generating 5 synthetic QA pairs from indexed documents...
+2026-06-02 22:54:03 - src.evaluator - INFO - Generated QA pair for source 'gate_22_ec_em.txt'
+2026-06-02 22:54:03 - src.evaluator - INFO - Generated QA pair for source 'gate_15_cs_software.txt'
+2026-06-02 22:54:03 - src.evaluator - INFO - Generated QA pair for source 'gate_08_cs_algorithms.txt'
+2026-06-02 22:54:04 - src.evaluator - INFO - Generated QA pair for source 'antigravity_brief.txt'
+2026-06-02 22:54:04 - src.evaluator - INFO - Generated QA pair for source 'gate_05_ee_syllabus.txt'
+2026-06-02 22:54:04 - src.evaluator - INFO - Attempting LangSmith evaluation run...
+2026-06-02 22:54:05 - src.evaluator - WARNING - LangSmith evaluation pipeline failed: Failed to GET /datasets in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/datasets?limit=100&name=advanced-rag-qa-dataset&offset=0', '{"detail":"Forbidden"}'). Falling back to local execution.
+2026-06-02 22:54:05 - src.evaluator - INFO - Running local evaluation suite on 5 test cases...
+2026-06-02 22:54:05 - src.evaluator - INFO - Evaluating local query 1/5: 'What is the formula for the cutoff frequency for TE_mn or TM_mn mode in a rectangular waveguide?'
+2026-06-02 22:54:05 - src.vector_store - INFO - Performing similarity search for query: 'What is the formula for the cutoff frequency for TE_mn or TM_mn mode in a rectangular waveguide?' (top_k=15)
+2026-06-02 22:54:05 - src.reranker - INFO - Loading CrossEncoder model: cross-encoder/ms-marco-MiniLM-L-6-v2...
+2026-06-02 22:54:14 - src.reranker - INFO - CrossEncoder model loaded successfully.
+2026-06-02 22:54:14 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What is the formula for the cutoff frequency for TE_mn or TM_mn mode in a rectangular waveguide?'
+2026-06-02 22:54:15 - src.reranker - INFO - Reranking finished. Top score: 0.9976
+2026-06-02 22:54:16 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 22:54:17 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 22:55:34 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 22:56:04 - src.evaluator - INFO - Evaluating local query 2/5: 'What are the four main Software Development Life Cycle (SDLC) Models mentioned in the text?'
+2026-06-02 22:56:04 - src.vector_store - INFO - Performing similarity search for query: 'What are the four main Software Development Life Cycle (SDLC) Models mentioned in the text?' (top_k=15)
+2026-06-02 22:56:04 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What are the four main Software Development Life Cycle (SDLC) Models mentioned in the text?'
+2026-06-02 22:56:05 - src.reranker - INFO - Reranking finished. Top score: 0.9967
+2026-06-02 22:56:06 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 22:56:06 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 22:56:15 - src.vector_store - INFO - Performing similarity search for query: 'whate is gate' (top_k=15)
+2026-06-02 22:56:15 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'whate is gate'
+2026-06-02 22:56:16 - src.reranker - INFO - Reranking finished. Top score: 0.9947
+2026-06-02 22:56:16 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 22:56:34 - src.rag_chain - ERROR - Error generating answer from ChatGroq: Error code: 429 - {'error': {'message': 'Rate limit reached for model `llama-3.1-8b-instant` in organization `org_01kt2550dserqre8yt7pdes06h` service tier `on_demand` on tokens per minute (TPM): Limit 6000, Used 5853, Requested 1089. Please try again in 9.42s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}
+2026-06-02 22:56:34 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e895f-27f6-7460-8110-9caec943e853
+2026-06-02 22:56:38 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 22:57:02 - src.evaluator - INFO - Evaluating local query 3/5: 'What is the main difference between the Divide and Conquer and Dynamic Programming algorithms?'
+2026-06-02 22:57:02 - src.vector_store - INFO - Performing similarity search for query: 'What is the main difference between the Divide and Conquer and Dynamic Programming algorithms?' (top_k=15)
+2026-06-02 22:57:02 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What is the main difference between the Divide and Conquer and Dynamic Programming algorithms?'
+2026-06-02 22:57:03 - src.reranker - INFO - Reranking finished. Top score: 0.9984
+2026-06-02 22:57:04 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 22:57:12 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 22:59:08 - src.evaluator - INFO - Evaluating local query 4/5: 'What techniques do they utilize to achieve their goal?'
+2026-06-02 22:59:08 - src.vector_store - INFO - Performing similarity search for query: 'What techniques do they utilize to achieve their goal?' (top_k=15)
+2026-06-02 22:59:08 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What techniques do they utilize to achieve their goal?'
+2026-06-02 22:59:09 - src.reranker - INFO - Reranking finished. Top score: 0.9837
+2026-06-02 22:59:10 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 22:59:13 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 22:59:56 - src.evaluator - INFO - Evaluating local query 5/5: 'What topics are covered under the category of Power Electronics in the syllabus?'
+2026-06-02 22:59:56 - src.vector_store - INFO - Performing similarity search for query: 'What topics are covered under the category of Power Electronics in the syllabus?' (top_k=15)
+2026-06-02 22:59:56 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What topics are covered under the category of Power Electronics in the syllabus?'
+2026-06-02 22:59:57 - src.reranker - INFO - Reranking finished. Top score: 0.8781
+2026-06-02 22:59:58 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:00:08 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:02:10 - src.evaluator - INFO - Saved eval run to local history file: logs\local_eval_history.json
+2026-06-02 23:04:32 - src.vector_store - INFO - Initializing HuggingFace Embeddings model: sentence-transformers/all-MiniLM-L6-v2...
+2026-06-02 23:04:37 - src.vector_store - INFO - Embeddings model loaded successfully.
+2026-06-02 23:04:37 - src.vector_store - INFO - Initializing persistent ChromaDB at ./chroma_db...
+2026-06-02 23:04:37 - src.vector_store - INFO - ChromaDB initialized successfully.
+2026-06-02 23:04:38 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 23:04:56 - src.vector_store - INFO - Performing similarity search for query: 'gate exam eligibility' (top_k=15)
+2026-06-02 23:04:56 - src.reranker - INFO - Loading CrossEncoder model: cross-encoder/ms-marco-MiniLM-L-6-v2...
+2026-06-02 23:05:04 - src.reranker - INFO - CrossEncoder model loaded successfully.
+2026-06-02 23:05:04 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'gate exam eligibility'
+2026-06-02 23:05:04 - src.reranker - INFO - Reranking finished. Top score: 0.9999
+2026-06-02 23:05:05 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:05:06 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:05:06 - __main__ - INFO - RAG execution tracked. LangSmith Run ID: 019e8967-1b75-76c3-8391-468481b8be1c
+2026-06-02 23:05:07 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 23:06:28 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 23:06:28 - src.evaluator - INFO - Generating 7 synthetic QA pairs from indexed documents...
+2026-06-02 23:06:29 - src.evaluator - INFO - Generated QA pair for source 'gate_43_aptitude_logical.txt'
+2026-06-02 23:06:30 - src.evaluator - INFO - Generated QA pair for source 'gate_22_ec_em.txt'
+2026-06-02 23:06:30 - src.evaluator - INFO - Generated QA pair for source 'gate_50_prep_virtual_calculator.txt'
+2026-06-02 23:06:30 - src.evaluator - INFO - Generated QA pair for source 'gate_21_ec_comm.txt'
+2026-06-02 23:06:30 - src.evaluator - INFO - Generated QA pair for source 'antigravity_brief.txt'
+2026-06-02 23:06:31 - src.evaluator - INFO - Generated QA pair for source 'gate_32_ee_machines.txt'
+2026-06-02 23:06:31 - src.evaluator - INFO - Generated QA pair for source 'gate_37_math_linear.txt'
+2026-06-02 23:06:31 - src.evaluator - INFO - Attempting LangSmith evaluation run...
+2026-06-02 23:06:32 - src.evaluator - WARNING - LangSmith evaluation pipeline failed: Failed to GET /datasets in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/datasets?limit=100&name=advanced-rag-qa-dataset&offset=0', '{"detail":"Forbidden"}'). Falling back to local execution.
+2026-06-02 23:06:32 - src.evaluator - INFO - Running local evaluation suite on 7 test cases...
+2026-06-02 23:06:32 - src.evaluator - INFO - Evaluating local query 1/7: 'What type of diagram is used to solve syllogisms in Analytical Aptitude?'
+2026-06-02 23:06:32 - src.vector_store - INFO - Performing similarity search for query: 'What type of diagram is used to solve syllogisms in Analytical Aptitude?' (top_k=15)
+2026-06-02 23:06:32 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What type of diagram is used to solve syllogisms in Analytical Aptitude?'
+2026-06-02 23:06:32 - src.reranker - INFO - Reranking finished. Top score: 0.9989
+2026-06-02 23:06:33 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:06:33 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:08:12 - src.evaluator - INFO - Evaluating local query 2/7: 'What is the formula for the cutoff frequency for the TE_mn or TM_mn mode in a rectangular waveguide?'
+2026-06-02 23:08:12 - src.vector_store - INFO - Performing similarity search for query: 'What is the formula for the cutoff frequency for the TE_mn or TM_mn mode in a rectangular waveguide?' (top_k=15)
+2026-06-02 23:08:12 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What is the formula for the cutoff frequency for the TE_mn or TM_mn mode in a rectangular waveguide?'
+2026-06-02 23:08:13 - src.reranker - INFO - Reranking finished. Top score: 0.9974
+2026-06-02 23:08:14 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:08:23 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:11:48 - src.evaluator - INFO - Evaluating local query 3/7: 'What is the correct order for entering an angle and a trigonometric function in the GATE Virtual Scientific Calculator?'
+2026-06-02 23:11:48 - src.vector_store - INFO - Performing similarity search for query: 'What is the correct order for entering an angle and a trigonometric function in the GATE Virtual Scientific Calculator?' (top_k=15)
+2026-06-02 23:11:48 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What is the correct order for entering an angle and a trigonometric function in the GATE Virtual Scientific Calculator?'
+2026-06-02 23:11:49 - src.reranker - INFO - Reranking finished. Top score: 0.9976
+2026-06-02 23:11:50 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:11:59 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:13:16 - src.evaluator - INFO - Evaluating local query 4/7: 'According to the text, what is the formula for the total transmitted power in Amplitude Modulation (AM)?'
+2026-06-02 23:13:16 - src.vector_store - INFO - Performing similarity search for query: 'According to the text, what is the formula for the total transmitted power in Amplitude Modulation (AM)?' (top_k=15)
+2026-06-02 23:13:16 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'According to the text, what is the formula for the total transmitted power in Amplitude Modulation (AM)?'
+2026-06-02 23:13:17 - src.reranker - INFO - Reranking finished. Top score: 0.9983
+2026-06-02 23:13:19 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:13:22 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')
+2026-06-02 23:13:28 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:15:22 - src.evaluator - INFO - Evaluating local query 5/7: 'What types of professionals are part of the project team?'
+2026-06-02 23:15:22 - src.vector_store - INFO - Performing similarity search for query: 'What types of professionals are part of the project team?' (top_k=15)
+2026-06-02 23:15:22 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What types of professionals are part of the project team?'
+2026-06-02 23:15:23 - src.reranker - INFO - Reranking finished. Top score: 0.9991
+2026-06-02 23:15:24 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:15:24 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:15:59 - src.evaluator - INFO - Evaluating local query 6/7: 'What are the types of losses in a single-phase transformer?'
+2026-06-02 23:15:59 - src.vector_store - INFO - Performing similarity search for query: 'What are the types of losses in a single-phase transformer?' (top_k=15)
+2026-06-02 23:15:59 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What are the types of losses in a single-phase transformer?'
+2026-06-02 23:16:00 - src.reranker - INFO - Reranking finished. Top score: 0.9881
+2026-06-02 23:16:01 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:16:12 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:18:04 - src.evaluator - INFO - Evaluating local query 7/7: 'What is the condition for a system of linear equations to have a unique solution?'
+2026-06-02 23:18:04 - src.vector_store - INFO - Performing similarity search for query: 'What is the condition for a system of linear equations to have a unique solution?' (top_k=15)
+2026-06-02 23:18:04 - src.reranker - INFO - Reranking 15 candidate chunks for query: 'What is the condition for a system of linear equations to have a unique solution?'
+2026-06-02 23:18:05 - src.reranker - INFO - Reranking finished. Top score: 0.9501
+2026-06-02 23:18:06 - src.rag_chain - INFO - Invoking ChatGroq (llama-3.1-8b-instant) for response...
+2026-06-02 23:18:16 - src.rag_chain - INFO - Response generated successfully.
+2026-06-02 23:19:34 - src.evaluator - INFO - Saved eval run to local history file: logs\local_eval_history.json
+2026-06-02 23:19:35 - src.evaluator - WARNING - Could not fetch historical runs from LangSmith (falling back to local history): Failed to GET /sessions in LangSmith API. HTTPError('403 Client Error: Forbidden for url: https://api.smith.langchain.com/sessions?limit=100&include_stats=True&offset=0', '{"detail":"Forbidden"}')

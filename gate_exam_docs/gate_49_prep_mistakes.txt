@@ -1,0 +1,6 @@
+Common Mistakes to Avoid in GATE Exam:
+Many highly prepared students score poorly due to tactical errors. Avoid these common traps:
+1. Neglecting General Aptitude and Math: Together, they contribute 28% of total marks and are generally easier to score than core technical subjects. Ensure daily practice for aptitude.
+2. Not practicing with the Virtual Scientific Calculator: The GATE exam does not allow physical calculators. The on-screen virtual calculator is slower and requires practice for complex calculations.
+3. Over-attempting with Guesswork: GATE has negative marking (1/3rd mark deducted for wrong MCQ answers; 2/3rd for 2-mark MCQs). Numerical Answer Type (NAT) and Multiple Select Questions (MSQ) do not have negative marking, so these should be fully attempted.
+4. Poor Time Management: Spending more than 5 minutes on a single question. If stuck, mark for review and move on.

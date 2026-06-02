@@ -1,0 +1,6 @@
+Power Electronics: Converters & SCR (GATE EE):
+Silicon Controlled Rectifier (SCR): A 4-layer, 3-junction PNPN thyristor device. Controlled by gate trigger pulse. Commutation: Turns off SCR by dropping current below holding current.
+Phase Controlled Rectifiers: Converts AC to variable DC using thyristors. Average output voltage for 1-phase fully controlled converter with highly inductive load: V_dc = (2 * V_m / pi) * cos(alpha), where alpha is firing angle.
+DC-to-DC Converters (Choppers): Step-up (Boost) or Step-down (Buck) DC voltages.
+Buck Converter Duty Cycle: D = V_out / V_in. Boost Converter: V_out = V_in / (1 - D).
+Inverters: Converts DC to variable AC. Pulse Width Modulation (PWM) controls output voltage harmonic content.

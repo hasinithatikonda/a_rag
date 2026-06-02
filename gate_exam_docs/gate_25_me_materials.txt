@@ -1,0 +1,10 @@
+Mechanics of Materials: Stress, Strain & Hooke's Law (GATE ME/CE):
+Stress (sigma) = Force / Area. Strain (epsilon) = Change in length / Original length.
+Hooke's Law: Stress is proportional to strain within the elastic limit: sigma = E * epsilon, where E is Young's Modulus.
+Shear Stress (tau) = G * gamma, where G is Shear Modulus and gamma is shear strain.
+Relationship between elastic constants E, G, K (Bulk Modulus), and Poisson's ratio (nu):
+1. E = 2G(1 + nu)
+2. E = 3K(1 - 2nu)
+3. E = 9KG / (3K + G).
+Bending Stress Formula (Flexure Equation): M / I = sigma / y = E / R, where M is bending moment, I is Area Moment of Inertia, y is distance from neutral axis, and R is radius of curvature.
+Torsion Equation for Shafts: T / J = tau / r = G * theta / L, where J is Polar Moment of Inertia, and L is shaft length.

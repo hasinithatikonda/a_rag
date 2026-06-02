@@ -1,0 +1,8 @@
+Theory of Computation: Finite Automata & Regular Languages (GATE CS):
+A Finite Automaton (FA) is represented as a 5-tuple (Q, Sigma, delta, q0, F).
+Regular languages are recognized by Finite Automata (DFA, NFA, epsilon-NFA) and represented using Regular Expressions.
+DFA vs NFA: DFAs have unique transitions for every input symbol. NFAs can have zero, one, or multiple transitions, including epsilon transitions. DFA and NFA have equal expressive power; any NFA can be converted to an equivalent DFA, although the number of states in the DFA can be exponentially larger (up to 2^n states, where n is the number of NFA states).
+Pumping Lemma for Regular Languages: Used to prove a language is NOT regular. It states that if a language L is regular, there exists a pumping length p such that any string s in L with |s| >= p can be split into s = xyz satisfying:
+1. |xy| <= p
+2. |y| > 0
+3. x(y^i)z is in L for all i >= 0.

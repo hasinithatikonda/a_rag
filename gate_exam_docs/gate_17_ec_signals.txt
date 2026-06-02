@@ -1,0 +1,7 @@
+Signals & Systems: Fourier Transform & LTI Systems (GATE EC/EE):
+A system is Linear if it satisfies Additivity and Homogeneity. It is Time-Invariant if a shift in input causes an identical shift in output.
+Linear Time-Invariant (LTI) systems are completely characterized by their impulse response h(t). The system output y(t) for any input x(t) is computed via Convolution:
+y(t) = x(t) * h(t) = Integral_{-infinity}^{infinity} x(tau) * h(t - tau) d_tau.
+Fourier Transform (FT): Converts a continuous-time signal to the frequency domain.
+Laplace Transform: Generalization of FT using s = sigma + j*omega. Used for continuous system analysis. The region of convergence (ROC) determines stability.
+Z-Transform: Discrete-time counterpart of Laplace using z = r * e^(j*omega). Stable systems have an ROC containing the unit circle.

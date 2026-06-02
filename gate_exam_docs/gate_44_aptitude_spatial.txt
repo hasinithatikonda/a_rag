@@ -1,0 +1,6 @@
+General Aptitude: Spatial Aptitude (GATE ALL):
+Spatial Aptitude assesses cognitive ability to manipulate 2D and 3D shapes.
+1. Transformation of Shapes: Translation, rotation, mirroring, scaling of shapes.
+2. Paper Folding and Cutting: Predicting the final shape when a folded paper is cut and unfolded. Mapped using mirror reflections across fold lines.
+3. Block Assemblies & Groups: Counting hidden cubes in a 3D block stack.
+4. Cubes and Dice: Identifying opposite faces of a folded 3D cube. Rule: In a standard 2D net layout of a cube, alternate faces are opposite to each other.

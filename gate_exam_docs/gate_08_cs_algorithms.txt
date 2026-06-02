@@ -1,0 +1,5 @@
+Algorithms: Divide & Conquer, Dynamic Programming (GATE CS):
+Algorithm Time Complexities are modeled using asymptotic notations: Big-O (upper bound), Omega (lower bound), and Theta (tight bound).
+Divide and Conquer: Breaks a problem into subproblems, solves them recursively, and combines solutions. Examples: Merge Sort (O(n log n)), Quick Sort (O(n^2) worst case, O(n log n) average case), Binary Search (O(log n)).
+Recurrence Relations: Solved using Master Theorem: T(n) = a*T(n/b) + f(n).
+Dynamic Programming: Solves problems by combining solutions to overlapping subproblems. Relies on Optimal Substructure and Overlapping Subproblems. Examples: Matrix Chain Multiplication, Longest Common Subsequence (LCS), 0/1 Knapsack (O(nW) pseudo-polynomial time), Bellman-Ford shortest paths.

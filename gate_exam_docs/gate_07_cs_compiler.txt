@@ -1,0 +1,7 @@
+Compiler Design: Lexical Analysis & Parsing (GATE CS):
+The compilation process consists of phases: Lexical Analysis, Syntax Analysis (Parsing), Semantic Analysis, Intermediate Code Generation (ICG), Code Optimization, and Code Generation.
+Lexical Analyzer: Converts source code character streams into Tokens. It is implemented using regular expressions and finite automata.
+Parsers (Syntax Analyzer): Constructs Parse Trees from token streams based on Context-Free Grammars (CFG).
+Parsers are divided into:
+1. Top-Down Parsers: LL(1), Recursive Descent Parser. LL(1) uses a parser table. A grammar cannot be LL(1) if it has left-recursion or ambiguity.
+2. Bottom-Up Parsers: LR(0), SLR(1), LALR(1), CLR(1). Expressive power order: LR(0) < SLR(1) < LALR(1) < CLR(1). CLR(1) uses lookaheads and has the largest parse table sizes.

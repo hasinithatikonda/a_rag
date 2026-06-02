@@ -1,0 +1,5 @@
+Fluid Mechanics: Continuity & Bernoulli's Equations (GATE ME/CE):
+Fluid Properties: Density, Viscosity (Newton's Law of Viscosity: tau = mu * du/dy), Surface Tension, Capillarity.
+Continuity Equation: Represents conservation of mass: div(rho * V) + drho/dt = 0. For incompressible steady flow: A1 * V1 = A2 * V2.
+Bernoulli's Equation: Represents conservation of energy for steady, incompressible, frictionless, irrotational flow: P / (rho * g) + V^2 / (2 * g) + z = Constant, where P/(rho*g) is pressure head, V^2/2g is kinetic head, and z is potential head.
+Flow Measurement Devices: Venturimeter (measures discharge, high coefficient of discharge C_d ~ 0.98), Orificemeter (low C_d ~ 0.6), Pitot tube (measures local velocity).

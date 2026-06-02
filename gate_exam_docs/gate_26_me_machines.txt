@@ -1,0 +1,5 @@
+Theory of Machines: Kinematic Pairs & Gears (GATE ME):
+Kinematic Pair: Connection between two links allowing relative motion. Types: Lower Pair (surface contact, e.g. sliding, turning), Higher Pair (point or line contact, e.g. gears, cams).
+Gruebler's Criterion for Plane Mechanisms: Degrees of Freedom (F) = 3(N - 1) - 2J - H, where N is the number of links, J is binary joints, and H is higher pairs.
+Gears: Toothed wheels transferring rotary motion. Law of Gearing: Angular velocity ratio remains constant during meshing. Modulus (m) = D / T (pitch diameter / number of teeth).
+Epicyclic Gear Train: A gear train where one or more gear axes rotate about another axis. Solved using tabular method. Used in differentials and automatic transmissions.

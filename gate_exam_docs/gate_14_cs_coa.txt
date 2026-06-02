@@ -1,0 +1,11 @@
+Computer Organization: Cache Memory & Pipelining (GATE CS):
+Cache Memory Mapping Schemes: Maps main memory blocks to cache lines:
+1. Direct Mapping: Memory block j maps to cache line (j mod number of cache lines).
+2. Fully Associative: A block can map to any line in cache. Tag comparison requires hardware parallel comparators.
+3. Set-Associative: Combines direct and associative. Cache is divided into sets. Block j maps to set (j mod number of sets).
+Pipelining: Executes multiple instructions concurrently in overlapping stages.
+Speedup (S) = Performance with pipeline / Performance without pipeline = Non-pipelined time / Pipelined time = k*t_n / (k + n - 1)*t_p.
+Pipeline Hazards limit speedup:
+1. Structural Hazards (resource conflicts)
+2. Data Hazards (RAW, WAR, WAW dependencies)
+3. Control Hazards (branches, jumps).

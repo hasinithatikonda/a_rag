@@ -1,0 +1,8 @@
+Vibrations: Single Degree of Freedom Systems (GATE ME):
+Free Undamped Vibration: Natural frequency omega_n = sqrt(k / m) rad/s, where k is spring stiffness and m is mass.
+Free Damped Vibration: Modeled as m*x'' + c*x' + k*x = 0, where c is the damping coefficient.
+Damping Ratio (zeta) = c / c_c = c / (2 * sqrt(k * m)).
+1. Over-damped (zeta > 1): No oscillations, slow exponential decay.
+2. Critically damped (zeta = 1): Rapid return to equilibrium without oscillation.
+3. Under-damped (zeta < 1): Decaying oscillatory motion. Damped natural frequency omega_d = omega_n * sqrt(1 - zeta^2).
+Logarithmic Decrement (delta) = ln(x_n / x_{n+1}) = 2 * pi * zeta / sqrt(1 - zeta^2).

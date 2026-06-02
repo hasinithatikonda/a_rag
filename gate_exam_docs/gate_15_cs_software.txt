@@ -1,0 +1,6 @@
+Software Engineering: SDLC Models & Testing (GATE CS):
+Software Development Life Cycle (SDLC) Models: Waterfall Model (linear, highly structured), Prototype Model (iterative prototyping), Spiral Model (risk-driven iteration), Agile Model (sprints, highly flexible).
+Software Testing Strategies:
+1. White Box Testing: Examines internal code structures and logic. Examples: Statement coverage, branch coverage, path coverage.
+2. Black Box Testing: Evaluates functional requirements without looking at code. Examples: Boundary Value Analysis (BVA), Equivalence Partitioning.
+Cyclomatic Complexity (M): Measures independent paths in a code block. Formula: M = E - V + 2P, where E is the number of edges, V is the number of vertices, and P is the number of connected components.

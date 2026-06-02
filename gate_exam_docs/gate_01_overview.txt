@@ -1,0 +1,6 @@
+GATE Exam Overview & Eligibility:
+The Graduate Aptitude Test in Engineering (GATE) is a national-level examination administered jointly by the IISc and seven IITs.
+It evaluates candidates' comprehensive understanding of undergraduate subjects in engineering and science.
+Eligibility: Students in their 3rd or higher year of any undergraduate degree or who have already completed any government-approved degree in Engineering, Technology, Architecture, Science, Commerce, or Arts are eligible to apply.
+Scores are valid for three years from the date of announcement of results.
+GATE scorecard is utilized for admissions to post-graduate programs (M.Tech, Ph.D.) and recruitment by Public Sector Undertakings (PSUs) such as ONGC, IOCL, HPCL, and BARC.

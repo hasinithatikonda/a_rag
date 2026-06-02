@@ -1,0 +1,5 @@
+GATE Mechanical Engineering (ME) Syllabus:
+The GATE ME syllabus technical sections are categorized into three major streams:
+1. Applied Mechanics and Design: Engineering Mechanics, Mechanics of Materials (Strength of Materials), Theory of Machines (Kinematics and Dynamics), Vibrations, and Machine Design.
+2. Fluid Mechanics and Thermal Sciences: Fluid Mechanics, Thermodynamics, Steam Tables, Rankine & Otto Cycles, Heat Transfer (conduction, convection, radiation), and Refrigeration & Air Conditioning.
+3. Materials, Manufacturing and Industrial Engineering: Engineering Materials, Metal Casting, Forming, Joining (welding), Machining and Machine Tool Operations, Metrology and Inspection, Computer Integrated Manufacturing (CIM), Production Planning and Control (PPC), Inventory Control, and Operations Research (Linear Programming, Transportation, Queuing).

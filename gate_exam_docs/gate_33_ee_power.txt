@@ -1,0 +1,5 @@
+Power Systems: Transmission Lines & Faults (GATE EE):
+Transmission Line Constants: R, L, C, G parameters. Short transmission lines (L < 80km): Capacitance is neglected. Medium lines (80-250km): Modeled using Nominal-T or Nominal-Pi methods. Long lines (>250km): Distributed parameters.
+Ferranti Effect: In long, unloaded or lightly loaded lines, receiving end voltage exceeds sending end voltage due to charging current: V_r > V_s.
+Load Flow Analysis: Computes voltage magnitudes and angles at buses. Solved iteratively using Gauss-Seidel method (slow, low memory) or Newton-Raphson method (fast quadratic convergence, high memory).
+Symmetrical Components: Unbalanced vectors are decomposed into Positive Sequence, Negative Sequence, and Zero Sequence vectors to analyze unsymmetrical faults (LG, LL, LLG).

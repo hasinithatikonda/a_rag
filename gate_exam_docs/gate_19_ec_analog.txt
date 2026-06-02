@@ -1,0 +1,8 @@
+Analog Circuits: BJT & Operational Amplifiers (GATE EC/EE):
+Bipolar Junction Transistor (BJT) Operating Modes:
+1. Active Mode: Emitter-Base junction forward biased, Collector-Base junction reverse biased. Used for Amplification. I_C = beta * I_B.
+2. Saturation Mode: Both junctions forward biased. Acts as a closed switch.
+3. Cut-off Mode: Both junctions reverse biased. Acts as an open switch.
+Operational Amplifiers (Op-Amps): High-gain direct-coupled differential amplifier.
+Ideal Op-Amp Characteristics: Infinite input impedance (R_in = infinity), zero output impedance (R_out = 0), infinite open-loop voltage gain (A_v = infinity), infinite bandwidth, infinite CMRR.
+Virtual Ground Concept: In negative feedback configuration, the potential difference between non-inverting (+) and inverting (-) terminals is zero (V_+ = V_-), provided open-loop gain is infinite.

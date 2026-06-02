@@ -1,0 +1,7 @@
+Mastering the GATE Virtual Scientific Calculator:
+The GATE exam provides a customized browser-based virtual scientific calculator.
+Key operational guidelines:
+1. No keyboard input: All values must be clicked using the mouse, which is slower. Get used to clicking precisely.
+2. Order of operations: It uses scientific notation. For trigonometric functions, enter the angle first then click 'sin' or 'cos'. For example, to calculate sin(30), click '30' then 'sin', not 'sin' then '30'.
+3. Memory functions: Use MC (Memory Clear), MR (Memory Recall), MS (Memory Store), and M+ (Memory Add) to store intermediate values and avoid writing them down on paper, saving time.
+4. Degree vs Radian: Ensure the correct mode is selected (Degree is default, but calculus/integration limits require Radian mode).

@@ -1,0 +1,38 @@
+[
+  {
+    "Date": "2026-06-02 22:13",
+    "Project": "local-eval-1780418617",
+    "Hit Rate": 1.0,
+    "MRR": 1.0,
+    "Faithfulness": 0.9210526315789473,
+    "Relevance": 0.8355315091076638,
+    "Correctness": 0.6355692491375158,
+    "Context Recall": 0.7307692307692308,
+    "Runs": 2,
+    "Url": "Local Run"
+  },
+  {
+    "Date": "2026-06-02 23:02",
+    "Project": "local-eval-1780421530",
+    "Hit Rate": 1.0,
+    "MRR": 1.0,
+    "Faithfulness": 0.79,
+    "Relevance": 0.7045920939428606,
+    "Correctness": 0.8009607278869094,
+    "Context Recall": 0.9236363636363636,
+    "Runs": 5,
+    "Url": "Local Run"
+  },
+  {
+    "Date": "2026-06-02 23:19",
+    "Project": "local-eval-1780422574",
+    "Hit Rate": 1.0,
+    "MRR": 1.0,
+    "Faithfulness": 0.854761904761905,
+    "Relevance": 0.7993111574435812,
+    "Correctness": 0.6591028793121299,
+    "Context Recall": 0.8265306122448981,
+    "Runs": 7,
+    "Url": "Local Run"
+  }
+]

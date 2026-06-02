@@ -1,0 +1,9 @@
+GATE Electronics & Communication (EC) Syllabus:
+Core Technical Sections in GATE EC include:
+1. Networks, Signals and Systems: Network solution methods, continuous and discrete-time signals, LTI systems, Fourier, Laplace and Z-transforms.
+2. Electronic Devices: Energy bands in silicon, carrier transport, P-N junction, Zener diode, BJT, MOS capacitor, MOSFET, LED, photodiode, and solar cell.
+3. Analog Circuits: Diode circuits, amplifer models, BJT and MOSFET amplifiers, operational amplifiers (Op-Amps) and applications, active filters, sinusoidal oscillators.
+4. Digital Circuits: Number systems, logic gates, minimization, sequential circuits (latches, flip-flops, counters, shift registers), ADCs and DACs.
+5. Control Systems: Basic control system components, transfer function, block diagram, signal flow graph, transient response, Routh-Hurwitz, Nyquist, Bode plots, state-space model.
+6. Communications: Random processes, analog communications (AM, FM), digital communications (PCM, DPCM, ASK, FSK, PSK), information theory.
+7. Electromagnetics: Maxwell's equations, plane waves, transmission lines, waveguides, antennas.

@@ -1,0 +1,8 @@
+General Aptitude: Analytical Aptitude & Logic (GATE ALL):
+Analytical Aptitude involves logical reasoning, deduction, and pattern recognition.
+Syllogisms: Statements and logical conclusions. Solved using Venn Diagrams. Rules:
+- 'All A are B': A is a subset of B.
+- 'Some A are B': Intersecting circles A and B.
+- 'No A is B': Disjoint circles A and B.
+Coding-Decoding: Mapping words to numbers or letters based on alphabet shifts.
+Blood Relations: Family trees mapped vertically by generations (grandparents, parents, children) and horizontally for siblings and spouses.

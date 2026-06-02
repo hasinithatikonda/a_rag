@@ -1,0 +1,6 @@
+Mock Test Analysis & Revision Guide for GATE:
+Taking mock tests without thorough analysis is ineffective. Follow the Three-Pass Mock Analysis strategy:
+1. Categorize mistakes: Conceptual errors (lack of understanding), Calculation errors (silly mistakes), and Time management errors (ran out of time).
+2. Conceptual Errors: Revise the entire topic immediately from reference notes and solve 10 practice questions.
+3. Calculation Errors: Practice step-by-step arithmetic without using external calculators (use the official virtual scientific calculator provided on-screen during the exam).
+Maintain a 'Mistake Book' where you write down every question you got wrong and its correct solution. Review this book weekly during revision.

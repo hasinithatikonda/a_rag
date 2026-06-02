@@ -1,0 +1,8 @@
+Databases: Normalization & SQL Queries (GATE CS):
+Database Normalization: Minimizes redundancy and dependency anomalies in tables. Defined by normal forms:
+1. 1NF: All attributes contain atomic values.
+2. 2NF: In 1NF and no partial dependencies (no non-prime attribute depends on a proper subset of any candidate key).
+3. 3NF: In 2NF and no transitive dependencies (for every FD X -> A, either X is a superkey or A is a prime attribute).
+4. BCNF: For every FD X -> A, X must be a superkey.
+Relational Algebra Operators: Selection (sigma), Projection (pi), Cartesian Product (cross), Join (bowtie), Division (slash).
+ACID Properties: Atomicity (ensured by Recovery Manager), Consistency, Isolation (ensured by Concurrency Control), Durability.

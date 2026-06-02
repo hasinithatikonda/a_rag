@@ -1,0 +1,10 @@
+Engineering Mathematics: Linear Algebra (GATE ALL):
+System of Linear Equations: Expressed as Ax = B. Ranked as:
+1. Consistent (has solutions): rank(A) = rank([A|B]). Unique solution if rank = n (number of variables). Infinite solutions if rank < n.
+2. Inconsistent (no solution): rank(A) < rank([A|B]).
+Eigenvalues and Eigenvectors: Characteristic equation: det(A - lambda * I) = 0.
+Cayley-Hamilton Theorem: Every square matrix satisfies its own characteristic equation. Used to find A^-1 and higher powers of A.
+Properties of Eigenvalues:
+1. Sum of eigenvalues equals the Trace of matrix (sum of diagonal elements).
+2. Product of eigenvalues equals the Determinant of matrix.
+3. Real symmetric matrices have real eigenvalues and orthogonal eigenvectors.

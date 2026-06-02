@@ -1,0 +1,6 @@
+Network Theory: Theorems & Resonance (GATE EC/EE):
+Kirchhoff's Laws: Kirchhoff's Current Law (KCL) represents conservation of charge. Kirchhoff's Voltage Law (KVL) represents conservation of energy.
+Superposition Theorem: In a linear active bilateral network containing multiple sources, the response in any branch is the sum of responses due to each source acting individually, with other sources turned off (voltage sources shorted, current sources opened).
+Thevenin's Theorem: Any linear active two-terminal network can be replaced by an equivalent voltage source V_th in series with an equivalent resistance R_th.
+Norton's Theorem: Replaces the network with an equivalent current source I_sc in parallel with R_th.
+Maximum Power Transfer Theorem: Maximum power is transferred to a load when load resistance equals Thevenin's resistance (R_L = R_th). For AC networks: Z_L = Z_th^* (complex conjugate).

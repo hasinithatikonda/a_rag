@@ -1,0 +1,6 @@
+Engineering Mathematics: Calculus & Limits (GATE ALL):
+Limits: Solved using standard limit theorems. If indeterminate forms occur (0/0 or infinity/infinity), apply L'Hopital's Rule (differentiate numerator and denominator separately).
+Mean Value Theorems:
+1. Rolle's Theorem: If f(x) is continuous in [a, b] and differentiable in (a, b) and f(a) = f(b), there exists c in (a, b) such that f'(c) = 0.
+2. Lagrange's Mean Value Theorem: Continuous and differentiable, there exists c in (a, b) such that f'(c) = (f(b) - f(a)) / (b - a).
+Maxima and Minima: For 1D function f(x), stationary points where f'(x) = 0. If f''(x) < 0, it is a local maximum; if f''(x) > 0, local minimum. If f''(x) = 0, check higher derivatives.

@@ -1,0 +1,9 @@
+Operating Systems: Process Scheduling & Deadlocks (GATE CS):
+CPU Scheduling Algorithms: First-Come First-Served (FCFS), Shortest Job First (SJF) (provably optimal for minimizing average waiting time), Round Robin (RR) (uses time slices/quantums), Priority Scheduling.
+Semaphores: An integer variable accessed via wait() and signal() atomic operations to manage synchronization. Binary semaphore takes values 0 and 1; counting semaphore takes any integer values.
+Deadlocks: Occur when processes are locked waiting for resources held by each other. Four necessary conditions:
+1. Mutual Exclusion
+2. Hold and Wait
+3. No Preemption
+4. Circular Wait.
+Deadlock Prevention eliminates one of the conditions. Deadlock Avoidance uses Banker's Algorithm (checks if allocating a resource leads to a safe sequence).
